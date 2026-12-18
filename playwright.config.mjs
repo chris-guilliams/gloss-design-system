@@ -19,7 +19,7 @@ export default defineConfig({
             name: 'desktop',
             use: {
                 ...devices['Desktop Chrome'],
-                viewport: { width: 1200, height: 900 },
+                viewport: { width: 1920, height: 1080 },
             },
         },
         {

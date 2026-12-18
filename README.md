@@ -129,7 +129,7 @@ Open <http://localhost:4000/> to browse the documentation site.
 
 ## Visual regression testing (Local)
 
-Gloss includes a lightweight, local-only visual snapshot testing tool powered by Playwright to catch unintended visual regressions across viewports (Desktop `1200px`, Tablet `768px`, Mobile `375px`) without committing binary images to Git.
+Gloss includes a lightweight, local-only visual snapshot testing tool powered by Playwright to catch unintended visual regressions across viewports (Desktop `1920px`, Tablet `768px`, Mobile `375px`) without committing binary images to Git.
 
 Snapshot baselines and test reports are kept local and ignored by `.gitignore` (`tests/visual/__snapshots__/`, `playwright-report/`).
 
